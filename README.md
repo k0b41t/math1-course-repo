@@ -49,4 +49,4 @@ AI lessons take about 14 class days across the year, mostly as short segments in
 - [Standards map](course-guide/standards-map.md)
 - [AI in this course](course-guide/ai-in-this-course.md)
 - [Assessment](course-guide/assessment.md)
-- [Templates](course-guide/templates/)
+- [Templates](https://github.com/k0b41t/math1-course-repo/tree/main/course-guide/templates) (on GitHub)

@@ -5,7 +5,7 @@
 | **Grade band** | 9–12 (Integrated Math 1, usually grade 9) |
 | **Duration** | ~25 days (50-minute periods), August–September |
 | **Learning objectives** | Students will be able to: <br>• use units to set up and solve multi-step problems and report answers with sensible accuracy <br>• interpret the parts of linear and exponential expressions in context <br>• create, solve and justify linear equations and inequalities in one variable, including absolute value <br>• write equations and inequalities that model constraints, and rearrange formulas <br>• follow the math class AI rule, disclose AI use, and keep personal information out of prompts <br>• use an AI study prompt to learn, and check an AI's math step by step |
-| **Materials** | Student devices; district-provisioned chat assistant; scientific calculator; graphing tool (Lesson 1.7); printed no-AI materials; [handouts](handouts/) |
+| **Materials** | Student devices; district-provisioned chat assistant; scientific calculator; graphing tool (Lesson 1.7); printed no-AI materials; handouts (listed below) |
 | **Standards alignment** | Math I: N-Q.1, N-Q.2, N-Q.3; A-SSE.1a, A-SSE.1b; A-CED.1 (CA), A-CED.2, A-CED.3, A-CED.4; A-REI.1, A-REI.3, A-REI.3.1 (CA) · Practices MP1, MP2, MP3, MP4, MP6 · AI targets [M1-7](https://ai-ed.omegabluecs.com/integrated-math-1/#m1-7--the-math-class-ai-rule), [M1-8](https://ai-ed.omegabluecs.com/integrated-math-1/#m1-8--privacy-and-healthy-chatbot-use) (part 1), [M1-6](https://ai-ed.omegabluecs.com/integrated-math-1/#m1-6--learn-math-with-ai), [M1-4](https://ai-ed.omegabluecs.com/integrated-math-1/#m1-4--check-the-ais-math) |
 
 ## What this means for…
