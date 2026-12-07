@@ -1,6 +1,6 @@
 # Standards Map
 
-Where each Mathematics I standard and each AI target is taught. Units 2–6 are planned; their rows are filled in as each unit is written.
+Where each Mathematics I standard and each AI target is taught. Units 3–6 are planned; their rows are filled in as each unit is written.
 
 ## Math I standards → lessons
 
@@ -17,9 +17,20 @@ Where each Mathematics I standard and each AI target is taught. Units 2–6 are 
 | A-CED.2, A-CED.3 | [Lesson 1.8](../units/01-relationships-between-quantities/lesson-08-modeling-with-constraints.md) |
 | A-CED.4 | [Lesson 1.9 · Rearranging formulas](../units/01-relationships-between-quantities/lesson-09-rearranging-formulas.md) |
 
-### Unit 2 · Linear and Exponential Relationships (planned)
+### Unit 2 · Linear and Exponential Relationships
 
-F-IF.1–7a, 7e, 9; F-BF.1a, 1b, 2, 3; F-LE.1a–c, 2, 3, 5; A-REI.10, 11, 12
+| Standard | Lesson |
+|---|---|
+| F-IF.1, F-IF.2 | [Lesson 2.1 · Functions and notation](../units/02-linear-and-exponential-relationships/lesson-01-functions-and-notation.md); [Lesson 2.2 · A model is a pattern](../units/02-linear-and-exponential-relationships/lesson-02-a-model-is-a-pattern.md) |
+| F-IF.3, F-BF.2 | [Lesson 2.5 · Sequences as functions](../units/02-linear-and-exponential-relationships/lesson-05-sequences.md) |
+| F-IF.4, F-IF.5, A-REI.10 | [Lesson 2.3 · Graphs and key features](../units/02-linear-and-exponential-relationships/lesson-03-graphs-and-key-features.md) |
+| F-IF.6 | [Lesson 2.4 · Rate of change](../units/02-linear-and-exponential-relationships/lesson-04-rate-of-change.md) |
+| F-IF.7a, F-IF.7e, F-IF.9, F-LE.5 | [Lesson 2.8 · Interpreting parameters and comparing functions](../units/02-linear-and-exponential-relationships/lesson-08-interpreting-parameters.md); F-LE.5 also in [Lesson 2.9](../units/02-linear-and-exponential-relationships/lesson-09-ai-energy-growth.md) |
+| F-BF.1a, F-BF.1b, F-LE.2 | [Lesson 2.6 · Building linear and exponential functions](../units/02-linear-and-exponential-relationships/lesson-06-building-functions.md); F-LE.2 also in [Lesson 2.9](../units/02-linear-and-exponential-relationships/lesson-09-ai-energy-growth.md) |
+| F-LE.1a–c, F-LE.3 | [Lesson 2.7 · Linear or exponential?](../units/02-linear-and-exponential-relationships/lesson-07-linear-or-exponential.md); [Lesson 2.9 · AI's energy use](../units/02-linear-and-exponential-relationships/lesson-09-ai-energy-growth.md) |
+| F-BF.3 | [Lesson 2.10 · Transforming graphs](../units/02-linear-and-exponential-relationships/lesson-10-transforming-graphs.md) |
+| A-REI.11 | [Lesson 2.11 · Solving by graphing](../units/02-linear-and-exponential-relationships/lesson-11-solving-by-graphing.md) |
+| A-REI.12 | [Lesson 2.12 · Linear inequalities in two variables](../units/02-linear-and-exponential-relationships/lesson-12-inequalities-in-two-variables.md) |
 
 ### Unit 3 · Reasoning with Equations (planned)
 
@@ -41,9 +52,9 @@ G-GPE.4, 5, 7
 
 | Target | Where taught |
 |---|---|
-| M1-1 A model is a pattern | Unit 2; Unit 4 (planned) |
+| M1-1 A model is a pattern | [Lesson 2.2](../units/02-linear-and-exponential-relationships/lesson-02-a-model-is-a-pattern.md); Unit 4 (planned) |
 | M1-2 Predict and measure error | Unit 4 (planned) |
-| M1-3 Linear or exponential? | Unit 2 (planned) |
+| M1-3 Linear or exponential? | [Lesson 2.9](../units/02-linear-and-exponential-relationships/lesson-09-ai-energy-growth.md) and [activity](../units/02-linear-and-exponential-relationships/activities/ai-energy-growth.md) |
 | M1-4 Check the AI's math | [Lesson 1.6](../units/01-relationships-between-quantities/lesson-06-check-the-ais-math.md) and [activity](../units/01-relationships-between-quantities/activities/check-the-ais-math.md); Units 3, 5, 6 (planned) |
 | M1-5 Lopsided data | Unit 4 (planned) |
 | M1-6 Learn math with AI | [Lesson 1.4](../units/01-relationships-between-quantities/lesson-04-learning-math-with-ai.md); Units 3, 5 (planned) |
