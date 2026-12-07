@@ -1,6 +1,6 @@
 # Standards Map
 
-Where each Mathematics I standard and each AI target is taught. Units 3–6 are planned; their rows are filled in as each unit is written.
+Where each Mathematics I standard and each AI target is taught. Units 4–6 are planned; their rows are filled in as each unit is written.
 
 ## Math I standards → lessons
 
@@ -32,9 +32,13 @@ Where each Mathematics I standard and each AI target is taught. Units 3–6 are 
 | A-REI.11 | [Lesson 2.11 · Solving by graphing](../units/02-linear-and-exponential-relationships/lesson-11-solving-by-graphing.md) |
 | A-REI.12 | [Lesson 2.12 · Linear inequalities in two variables](../units/02-linear-and-exponential-relationships/lesson-12-inequalities-in-two-variables.md) |
 
-### Unit 3 · Reasoning with Equations (planned)
+### Unit 3 · Reasoning with Equations
 
-A-REI.5, A-REI.6
+| Standard | Lesson |
+|---|---|
+| A-REI.5 | [Lesson 3.3 · Elimination and why it works](../units/03-reasoning-with-equations/lesson-03-elimination.md); [Lesson 3.6 · Check the AI's systems](../units/03-reasoning-with-equations/lesson-06-check-the-ais-systems.md) |
+| A-REI.6 | [Lesson 3.1 · Systems by graphing](../units/03-reasoning-with-equations/lesson-01-systems-by-graphing.md); [Lesson 3.2 · Substitution](../units/03-reasoning-with-equations/lesson-02-substitution.md); [Lesson 3.3](../units/03-reasoning-with-equations/lesson-03-elimination.md); [Lesson 3.4 · No solution or infinitely many](../units/03-reasoning-with-equations/lesson-04-special-systems.md); [Lesson 3.5 · Modeling with systems](../units/03-reasoning-with-equations/lesson-05-modeling-with-systems.md) |
+| A-CED.3 (systems) | [Lesson 3.5](../units/03-reasoning-with-equations/lesson-05-modeling-with-systems.md); [Lesson 3.6](../units/03-reasoning-with-equations/lesson-06-check-the-ais-systems.md) |
 
 ### Unit 4 · Descriptive Statistics (planned)
 
@@ -55,8 +59,8 @@ G-GPE.4, 5, 7
 | M1-1 A model is a pattern | [Lesson 2.2](../units/02-linear-and-exponential-relationships/lesson-02-a-model-is-a-pattern.md); Unit 4 (planned) |
 | M1-2 Predict and measure error | Unit 4 (planned) |
 | M1-3 Linear or exponential? | [Lesson 2.9](../units/02-linear-and-exponential-relationships/lesson-09-ai-energy-growth.md) and [activity](../units/02-linear-and-exponential-relationships/activities/ai-energy-growth.md) |
-| M1-4 Check the AI's math | [Lesson 1.6](../units/01-relationships-between-quantities/lesson-06-check-the-ais-math.md) and [activity](../units/01-relationships-between-quantities/activities/check-the-ais-math.md); Units 3, 5, 6 (planned) |
+| M1-4 Check the AI's math | [Lesson 1.6](../units/01-relationships-between-quantities/lesson-06-check-the-ais-math.md) and [activity](../units/01-relationships-between-quantities/activities/check-the-ais-math.md); [Lesson 3.6](../units/03-reasoning-with-equations/lesson-06-check-the-ais-systems.md) and [activity](../units/03-reasoning-with-equations/activities/check-the-ais-systems.md); Units 5, 6 (planned) |
 | M1-5 Lopsided data | Unit 4 (planned) |
-| M1-6 Learn math with AI | [Lesson 1.4](../units/01-relationships-between-quantities/lesson-04-learning-math-with-ai.md); Units 3, 5 (planned) |
+| M1-6 Learn math with AI | [Lesson 1.4](../units/01-relationships-between-quantities/lesson-04-learning-math-with-ai.md); [Lesson 3.7](../units/03-reasoning-with-equations/lesson-07-study-with-ai.md); Unit 5 (planned) |
 | M1-7 The math class AI rule | [Lesson 1.1](../units/01-relationships-between-quantities/lesson-01-course-launch.md); all units; year-end reflection in Unit 6 (planned) |
 | M1-8 Privacy and healthy chatbot use | [Lesson 1.1](../units/01-relationships-between-quantities/lesson-01-course-launch.md) (part 1); Unit 4 (part 2, planned) |
