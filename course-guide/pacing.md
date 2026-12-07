@@ -8,8 +8,8 @@ Built around a 180-day year with 50-minute class periods: about 157 instructiona
 | Oct–Nov | [Unit 2 · Linear and Exponential Relationships](../units/02-linear-and-exponential-relationships/) | ~35 | Rule vs. pattern, teacher demonstration (M1-1); linear or exponential growth in AI's energy and water use (M1-3) |
 | Dec | [Unit 3 · Reasoning with Equations](../units/03-reasoning-with-equations/) | ~18 | Checking AI-solved systems (M1-4); study practice (M1-6) |
 | Jan–Feb | [Unit 4 · Descriptive Statistics](../units/04-descriptive-statistics/) | ~32 | Predict and measure error (M1-2); best fit as "learning" (M1-1); lopsided data, teacher demonstration (M1-5); teen AI-use survey data and healthy chatbot use (M1-8, part 2); Data and AI project |
-| Mar–Apr | Unit 5 · Congruence, Proof and Constructions | ~32 | Checking AI-written transformation descriptions (M1-4); study practice (M1-6) |
-| May | Unit 6 · Connecting Algebra and Geometry Through Coordinates | ~15 | Checking AI coordinate work (M1-4); year-end reflection on AI use (M1-7) |
+| Mar–Apr | [Unit 5 · Congruence, Proof and Constructions](../units/05-congruence-proof-constructions/) | ~32 | Checking AI-written transformation descriptions (M1-4); study practice (M1-6) |
+| May | [Unit 6 · Connecting Algebra and Geometry Through Coordinates](../units/06-coordinates-algebra-and-geometry/) | ~15 | Checking AI coordinate work (M1-4); year-end reflection on AI use (M1-7) |
 
 ## Weekly rhythm (suggested)
 

@@ -1,6 +1,6 @@
 # Standards Map
 
-Where each Mathematics I standard and each AI target is taught. Units 5–6 are planned; their rows are filled in as each unit is written.
+Where each Mathematics I standard and each AI target is taught. Every Mathematics I content standard is taught in at least one lesson.
 
 ## Math I standards → lessons
 
@@ -53,13 +53,28 @@ Where each Mathematics I standard and each AI target is taught. Units 5–6 are 
 | S-ID.9 | [Lesson 4.8 · Correlation is not causation](../units/04-descriptive-statistics/lesson-08-correlation-and-causation.md); [Lesson 4.9](../units/04-descriptive-statistics/lesson-09-predict-and-measure-error.md) |
 | All of the above | [Project · Data and AI](../units/04-descriptive-statistics/projects/data-and-ai-project.md) |
 
-### Unit 5 · Congruence, Proof and Constructions (planned)
+### Unit 5 · Congruence, Proof and Constructions
 
-G-CO.1–8, 12, 13
+| Standard | Lesson |
+|---|---|
+| G-CO.1 | [Lesson 5.1 · Precise definitions](../units/05-congruence-proof-constructions/lesson-01-precise-definitions.md) |
+| G-CO.2 | [Lesson 5.2 · Transformations as functions](../units/05-congruence-proof-constructions/lesson-02-transformations-as-functions.md); [Lesson 5.6](../units/05-congruence-proof-constructions/lesson-06-check-the-ais-transformations.md) |
+| G-CO.3 | [Lesson 5.3 · Symmetry](../units/05-congruence-proof-constructions/lesson-03-symmetry.md) |
+| G-CO.4 | [Lesson 5.4 · Defining rotations, reflections and translations](../units/05-congruence-proof-constructions/lesson-04-defining-rigid-motions.md); [Lesson 5.6](../units/05-congruence-proof-constructions/lesson-06-check-the-ais-transformations.md) |
+| G-CO.5 | [Lesson 5.5 · Drawing and specifying transformations](../units/05-congruence-proof-constructions/lesson-05-specifying-transformations.md); [Lesson 5.6 · Check the AI's transformations](../units/05-congruence-proof-constructions/lesson-06-check-the-ais-transformations.md) |
+| G-CO.6 | [Lesson 5.7 · Rigid motions and congruence](../units/05-congruence-proof-constructions/lesson-07-rigid-motions-and-congruence.md) |
+| G-CO.7 | [Lesson 5.8 · Congruent triangles and corresponding parts](../units/05-congruence-proof-constructions/lesson-08-corresponding-parts.md) |
+| G-CO.8 | [Lesson 5.9 · Triangle congruence criteria](../units/05-congruence-proof-constructions/lesson-09-triangle-congruence-criteria.md) |
+| G-CO.12 | [Lesson 5.10 · Constructions](../units/05-congruence-proof-constructions/lesson-10-constructions.md) |
+| G-CO.13 | [Lesson 5.11 · Constructing inscribed polygons](../units/05-congruence-proof-constructions/lesson-11-inscribed-polygons.md) |
 
-### Unit 6 · Connecting Algebra and Geometry Through Coordinates (planned)
+### Unit 6 · Connecting Algebra and Geometry Through Coordinates
 
-G-GPE.4, 5, 7
+| Standard | Lesson |
+|---|---|
+| G-GPE.4 | [Lesson 6.1 · The distance formula](../units/06-coordinates-algebra-and-geometry/lesson-01-distance-formula.md); [Lesson 6.3 · Coordinate proofs](../units/06-coordinates-algebra-and-geometry/lesson-03-coordinate-proofs.md); [Lesson 6.5](../units/06-coordinates-algebra-and-geometry/lesson-05-check-the-ais-coordinate-work.md) |
+| G-GPE.5 | [Lesson 6.2 · Slopes of parallel and perpendicular lines](../units/06-coordinates-algebra-and-geometry/lesson-02-parallel-and-perpendicular-slopes.md); [Lesson 6.5](../units/06-coordinates-algebra-and-geometry/lesson-05-check-the-ais-coordinate-work.md) |
+| G-GPE.7 | [Lesson 6.1](../units/06-coordinates-algebra-and-geometry/lesson-01-distance-formula.md); [Lesson 6.4 · Perimeter and area with coordinates](../units/06-coordinates-algebra-and-geometry/lesson-04-perimeter-and-area.md) |
 
 ## AI targets → lessons
 
@@ -68,8 +83,8 @@ G-GPE.4, 5, 7
 | M1-1 A model is a pattern | [Lesson 2.2](../units/02-linear-and-exponential-relationships/lesson-02-a-model-is-a-pattern.md); [Lesson 4.9](../units/04-descriptive-statistics/lesson-09-predict-and-measure-error.md); [project](../units/04-descriptive-statistics/projects/data-and-ai-project.md) |
 | M1-2 Predict and measure error | [Lesson 4.9](../units/04-descriptive-statistics/lesson-09-predict-and-measure-error.md); [project](../units/04-descriptive-statistics/projects/data-and-ai-project.md) |
 | M1-3 Linear or exponential? | [Lesson 2.9](../units/02-linear-and-exponential-relationships/lesson-09-ai-energy-growth.md) and [activity](../units/02-linear-and-exponential-relationships/activities/ai-energy-growth.md) |
-| M1-4 Check the AI's math | [Lesson 1.6](../units/01-relationships-between-quantities/lesson-06-check-the-ais-math.md) and [activity](../units/01-relationships-between-quantities/activities/check-the-ais-math.md); [Lesson 3.6](../units/03-reasoning-with-equations/lesson-06-check-the-ais-systems.md) and [activity](../units/03-reasoning-with-equations/activities/check-the-ais-systems.md); Units 5, 6 (planned) |
+| M1-4 Check the AI's math | [Lesson 1.6](../units/01-relationships-between-quantities/lesson-06-check-the-ais-math.md) and [activity](../units/01-relationships-between-quantities/activities/check-the-ais-math.md); [Lesson 3.6](../units/03-reasoning-with-equations/lesson-06-check-the-ais-systems.md) and [activity](../units/03-reasoning-with-equations/activities/check-the-ais-systems.md); [Lesson 5.6](../units/05-congruence-proof-constructions/lesson-06-check-the-ais-transformations.md) and [activity](../units/05-congruence-proof-constructions/activities/check-the-ais-transformations.md); [Lesson 6.5](../units/06-coordinates-algebra-and-geometry/lesson-05-check-the-ais-coordinate-work.md) |
 | M1-5 Lopsided data | [Lesson 4.10](../units/04-descriptive-statistics/lesson-10-lopsided-data.md) and [activity](../units/04-descriptive-statistics/activities/lopsided-data.md); [project](../units/04-descriptive-statistics/projects/data-and-ai-project.md) |
-| M1-6 Learn math with AI | [Lesson 1.4](../units/01-relationships-between-quantities/lesson-04-learning-math-with-ai.md); [Lesson 3.7](../units/03-reasoning-with-equations/lesson-07-study-with-ai.md); Unit 5 (planned) |
-| M1-7 The math class AI rule | [Lesson 1.1](../units/01-relationships-between-quantities/lesson-01-course-launch.md); all units; year-end reflection in Unit 6 (planned) |
+| M1-6 Learn math with AI | [Lesson 1.4](../units/01-relationships-between-quantities/lesson-04-learning-math-with-ai.md); [Lesson 3.7](../units/03-reasoning-with-equations/lesson-07-study-with-ai.md); [Lesson 5.12](../units/05-congruence-proof-constructions/lesson-12-study-with-ai.md); [Lesson 6.6](../units/06-coordinates-algebra-and-geometry/lesson-06-year-end-ai-reflection.md) |
+| M1-7 The math class AI rule | [Lesson 1.1](../units/01-relationships-between-quantities/lesson-01-course-launch.md); all units; [Lesson 6.6 · Year-end reflection](../units/06-coordinates-algebra-and-geometry/lesson-06-year-end-ai-reflection.md) |
 | M1-8 Privacy and healthy chatbot use | [Lesson 1.1](../units/01-relationships-between-quantities/lesson-01-course-launch.md) (part 1); [Lesson 4.4](../units/04-descriptive-statistics/lesson-04-teens-and-ai-chatbots.md) (part 2) and [activity](../units/04-descriptive-statistics/activities/teens-and-ai-companions.md) |
