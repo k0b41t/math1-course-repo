@@ -10,7 +10,7 @@ How students use AI in Integrated Math 1, and the classroom rules that keep that
 
 ## AI types used
 
-The course names AI by type, never by product. Definitions are in the guide's [glossary](https://ai-ed.omegabluecs.com/glossary/). Example products for each type are on the guide's AI tools page.
+The course names AI by type, never by product. Definitions are in the guide's [glossary](https://ai-ed.omegabluecs.com/glossary/). Example products for each type, with their age terms, are on the guide's [AI tools page](https://ai-ed.omegabluecs.com/ai-tools/).
 
 | AI type | Where it's used | No-AI alternative |
 |---|---|---|
