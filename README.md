@@ -37,7 +37,7 @@ Lessons tag the AI targets they teach and link back to the target and its rubric
 | 1 | [Relationships Between Quantities](units/01-relationships-between-quantities/) | ~25 | M1-7, M1-8 (part 1), M1-6, M1-4 | Reviewed |
 | 2 | [Linear and Exponential Relationships](units/02-linear-and-exponential-relationships/) | ~35 | M1-1, M1-3 | Draft |
 | 3 | [Reasoning with Equations](units/03-reasoning-with-equations/) | ~18 | M1-4, M1-6 | Draft |
-| 4 | Descriptive Statistics | ~32 | M1-2, M1-1, M1-5, M1-8 (part 2); Data and AI project | Planned |
+| 4 | [Descriptive Statistics](units/04-descriptive-statistics/) | ~32 | M1-2, M1-1, M1-5, M1-8 (part 2); Data and AI project | Draft |
 | 5 | Congruence, Proof and Constructions | ~32 | M1-4, M1-6 | Planned |
 | 6 | Connecting Algebra and Geometry Through Coordinates | ~15 | M1-4, M1-7 | Planned |
 
