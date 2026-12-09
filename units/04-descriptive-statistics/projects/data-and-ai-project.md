@@ -9,6 +9,8 @@
 | **AI type** | None required. A district-provisioned chat assistant may be used only to explain a concept, under the math class AI rule, and must be disclosed. |
 | **No-AI alternative** | The project needs no AI |
 
+**Student version:** [Data and AI Project student project (PDF)](https://github.com/k0b41t/math1-course-repo/blob/main/units/04-descriptive-statistics/projects/data-and-ai-project-student.pdf), with fillable reflection boxes; the same project as a [web page](data-and-ai-project-student.md). Give it to each student. It states the mission, the report sections, the requirements, the choices, the milestones, AI use and the scoring, and leaves the spreadsheet steps to the student. The rest of this page is the teacher version, with the supports and what the fairness check should find. To change the student version, edit the `-student.md` file and regenerate the PDF with the AI Education guide's `resources/brand/documents/tools/md2pdf.py`.
+
 ## The task (student-facing)
 
 Companies build AI models from data. You will build one too: a linear model that makes predictions from a data set. Then you will check it the way a careful engineer would: how big its errors are, whom it might serve badly, and what it can't tell us.
